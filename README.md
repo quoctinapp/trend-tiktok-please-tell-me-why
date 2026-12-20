@@ -1,13 +1,28 @@
-# trend-tiktok-please-tell-me-why
-B1: Tổ hợp Window + r -> Gõ cmd -> enter.
+# Trend TikTok: Please Tell Me Why
 
-B2: Copy this code paste to terminal: https://github.com/quoctinapp/trend-tiktok-please-tell-me-why.git
+Một trang web vui tái hiện trend "Please Tell Me Why" trên TikTok: ảnh động kèm nhạc nền, chạy ngay trong trình duyệt. Dự án luyện tập HTML/CSS/JavaScript.
 
-B3: Tạo 1 folder assets trong foler trend-tiktok-please-tell-me-why và chuyển các thư mục sau vào:
-+ boo_open.png
-+ index.css
-+ index.js
-+ music.mp4
+## Chạy thử
 
-B4: Mở folder trend-tiktok-please-tell-me-why -> Tìm file index.html -> Nhấp đúp chuột trái -> Nhấp đúp chuột phải vào index.html để chạy.
-B5: Bấm nút play trên audio -> Done
+1. Tải mã nguồn về:
+   ```bash
+   git clone https://github.com/quoctinapp/trend-tiktok-please-tell-me-why.git
+   ```
+2. Mở `index.html` bằng trình duyệt.
+3. Bấm nút play trên khung nhạc để bắt đầu.
+
+> Trình duyệt chỉ cho phát nhạc sau khi người dùng bấm, nên cần bấm play thủ công.
+
+## Cấu trúc
+
+```
+├── index.html     # trang chính
+├── index.css      # giao diện, hiệu ứng
+├── index.js       # điều khiển hoạt ảnh và âm thanh
+├── boo_open.png   # ảnh
+└── music.mp4      # nhạc nền
+```
+
+## Công nghệ
+
+HTML, CSS, JavaScript thuần.
